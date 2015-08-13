@@ -1,4 +1,4 @@
-- Implement semver. For real.
+- ~~Implement semver. For real.~~
 - Later version to include "fast" read-only for consuming small amount of data and Dolly back-filling in background process.
 - Unused fields should not be lost when writing back to Couch
 - Don't initialize properties which are not explicitly set
