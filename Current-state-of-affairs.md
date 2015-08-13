@@ -10,7 +10,7 @@
 - Default properties – make them work
 - Add ability to define/override primary key property
 - `save!` should check if object responds to `valid?` and raises an exception if invalid.
-- Remove default views
+- ~~Remove default views~~
 - Add interface to create custom views
 - Extend design task to import validation and other 2 legit 2 quit functions
 - Refactor how properties are created to override setters/getters
